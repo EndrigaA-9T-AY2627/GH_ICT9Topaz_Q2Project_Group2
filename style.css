@@ -1,14 +1,14 @@
-  body {
-    background-image: url('index bg.png');
-    background-size: cover;
-    background-position: center;
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-image: url(about\ bg.png);
     background-repeat: no-repeat;
-    height: 100vh;
-    margin: 0;
-  }
+    background-attachment: fixed;
+    background-size: 100%;
+}
 
 
 .topnav{
+  border-bottom: #185d76;
   background-color: #f8f8f8;
   overflow: hidden;
 }
@@ -40,9 +40,7 @@
   background-color: #185d76;
 }
 
-.card img {
-  width: 100%;
-  height: 120px;      
-  object-fit: cover;  
-  border-radius: 8px;
+
+.btn:hover{
+  background-color: #104153;
 }
