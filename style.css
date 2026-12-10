@@ -1,21 +1,19 @@
-body{
+body {
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    background-size: 100%;
+    background-color: #ffffff;
 }
 
-.heading{
+.heading {
     color: #185d76;
 }
 
-.topnav{
+.topnav {
     border-bottom: #185d76;
     background-color: #f8f8f8;
     overflow: hidden;
 }
 
-.topnav a{
+.topnav a {
     float: left;
     display: block;
     color: #185d76;
@@ -26,22 +24,21 @@ body{
     border-bottom: 3px solid transparent;
 }
 
-
-.topnav a:hover{
+.topnav a:hover,
+.topnav a.active {
     border-bottom: 3px solid #185d76;
 }
 
-
-.topnav a.active{
-    border-bottom: 3px solid #185d76;
-}
-
-.btn{
+.btn-teal {
     background-color: #185d76;
+    border-color: #185d76;
+    color: #ffffff;
 }
 
-.btn:hover{
+.btn-teal:hover {
     background-color: #104153;
+    border-color: #104153;
+    color: #ffffff;
 }
 
 /* HERO SECTION */
@@ -53,14 +50,7 @@ body{
 }
 
 .hero-image.contact-hero {
-    background-image: url("contact\ bg.png");
-}
-
-.hero-image::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
+    background: url("contact bg.png") center top / cover no-repeat;
 }
 
 .hero-text {
@@ -82,6 +72,11 @@ body{
     font-size: clamp(1rem, 1.7vw, 1.3rem);
     line-height: 1.65;
     color: #343a40;
+}
+
+.school-hours{
+    align-items: center;
+    text-align: center;
 }
 
 /* FOOTER */
