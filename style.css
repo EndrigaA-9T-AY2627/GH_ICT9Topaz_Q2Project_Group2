@@ -39,3 +39,10 @@
 .btn{
   background-color: #185d76;
 }
+
+.card img {
+  width: 100%;
+  height: 120px;      
+  object-fit: cover;  
+  border-radius: 8px;
+}
