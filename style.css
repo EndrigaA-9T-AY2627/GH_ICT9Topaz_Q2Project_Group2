@@ -44,3 +44,30 @@ body{
 .btn:hover{
   background-color: #104153;
 }
+
+/* FOOTER */
+.footer-logo {
+    max-width: 170px;
+}
+
+.footer-heading {
+    color: #1f2428;
+    font-size: clamp(1.1rem, 1.5vw, 1.3rem);
+}
+
+.footer-links a,
+.footer-contact a {
+    color: #055a68;
+    font-size: clamp(0.95rem, 1.1vw, 1.05rem);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+    color: #033b44;
+}
+
+.footer-bottom {
+    background-color: #055a68;
+}
