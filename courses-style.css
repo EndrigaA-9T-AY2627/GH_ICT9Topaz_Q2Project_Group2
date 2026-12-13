@@ -39,7 +39,9 @@ body{
   background-color: #104153;
 }
 
-
+.heading{
+    color: #185d76;
+}
 
 /* FOOTER */
 .footer-logo {
